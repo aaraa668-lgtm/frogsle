@@ -5,6 +5,7 @@ namespace Frogs
         Bitmap leftFrog, rightFrog, emptyFrog;
         int[] gameField = { 1, 1, 1, 1, 0, 2, 2, 2, 2 };
         int indexEmptyCell = 4;
+        int countSteps = 0;
 
         void showGameFild()
         {
@@ -27,7 +28,7 @@ namespace Frogs
             showGameFild();
         }
 
-       
+
 
         private void dataGridViewFrogs_CellContentClick(object sender, DataGridViewCellEventArgs e)
         {
@@ -37,12 +38,20 @@ namespace Frogs
                 gameField[indexEmptyCell] = gameField[column];
                 gameField[column] = 0;
                 indexEmptyCell = column;
+                countSteps++;
+                labelCountSteps.Text = countSteps.ToString();
                 showGameFild();
             }
-            else {
+            else
+            {
                 MessageBox.Show("Õ≈«ﬂ!!");
             }
-           
+
+        }
+
+        private void label1_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }

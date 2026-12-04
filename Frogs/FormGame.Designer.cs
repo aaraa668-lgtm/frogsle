@@ -38,6 +38,8 @@
             Column7 = new DataGridViewImageColumn();
             Column8 = new DataGridViewImageColumn();
             Column9 = new DataGridViewImageColumn();
+            label1 = new Label();
+            labelCountSteps = new Label();
             ((System.ComponentModel.ISupportInitialize)dataGridViewFrogs).BeginInit();
             SuspendLayout();
             // 
@@ -99,16 +101,41 @@
             Column9.HeaderText = "Column9";
             Column9.Name = "Column9";
             // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Font = new Font("Segoe UI", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 204);
+            label1.Location = new Point(44, 316);
+            label1.Name = "label1";
+            label1.Size = new Size(224, 30);
+            label1.TabIndex = 1;
+            label1.Text = "Количество шагов - ";
+            label1.Click += label1_Click;
+            // 
+            // labelCountSteps
+            // 
+            labelCountSteps.AutoSize = true;
+            labelCountSteps.Font = new Font("Segoe UI Semibold", 12F, FontStyle.Bold, GraphicsUnit.Point, 204);
+            labelCountSteps.ForeColor = Color.Red;
+            labelCountSteps.Location = new Point(310, 323);
+            labelCountSteps.Name = "labelCountSteps";
+            labelCountSteps.Size = new Size(19, 21);
+            labelCountSteps.TabIndex = 2;
+            labelCountSteps.Text = "0";
+            // 
             // FormGame
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1006, 450);
+            Controls.Add(labelCountSteps);
+            Controls.Add(label1);
             Controls.Add(dataGridViewFrogs);
             Name = "FormGame";
             Text = "Лягушки-попрыгушки";
             ((System.ComponentModel.ISupportInitialize)dataGridViewFrogs).EndInit();
             ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
@@ -123,5 +150,7 @@
         private DataGridViewImageColumn Column7;
         private DataGridViewImageColumn Column8;
         private DataGridViewImageColumn Column9;
+        private Label label1;
+        private Label labelCountSteps;
     }
 }
