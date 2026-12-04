@@ -35,11 +35,17 @@ namespace Frogs
         private void dataGridViewFrogs_CellContentClick(object sender, DataGridViewCellEventArgs e)
         {
             int column = e.ColumnIndex;
-            //MessageBox.Show(e.ColumnIndex.ToString());
-            gameField[indexEmptyCell] = gameField[column];
-            gameField[column] = 0;
-            indexEmptyCell = column;
-            showGameFild();
+            if (Math.Abs(column - indexEmptyCell) <= 2)
+            {  //MessageBox.Show(e.ColumnIndex.ToString());
+                gameField[indexEmptyCell] = gameField[column];
+                gameField[column] = 0;
+                indexEmptyCell = column;
+                showGameFild();
+            }
+            else {
+                MessageBox.Show("ÍÅÇß!!");
+            }
+           
         }
     }
 }
