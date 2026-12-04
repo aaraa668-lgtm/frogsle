@@ -27,10 +27,7 @@ namespace Frogs
             showGameFild();
         }
 
-        private void button1_Click(object sender, EventArgs e)
-        {
-            dataGridViewFrogs.Rows[0].Cells[0].Value = leftFrog;
-        }
+       
 
         private void dataGridViewFrogs_CellContentClick(object sender, DataGridViewCellEventArgs e)
         {
